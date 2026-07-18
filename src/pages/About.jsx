@@ -28,6 +28,7 @@ export default function About() {
                 "Mempelajari React js mulai dari dasar dasar yaitu install kemudian cara menjalankanya dan juga tentang structur project mulai dari .jsx,.js hingga codingannya. Dan juga Pengenalan GitHub mulai dari cara pakainya hingga bagaimana cara mengupload project ke GitHub.",
               images: [ReactDay1, GithubDay1],
               chips: ["React", "GitHub"],
+              link: "https://project-todoo-l-ist-and-project-akh.vercel.app/",
             },
             {
               id: 2,
